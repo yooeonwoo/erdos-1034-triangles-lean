@@ -28,3 +28,7 @@ The public declarations are in [Defs.lean](Erdos1034Triangles/Defs.lean). [Chall
 The definition and four theorem statements are copyright 2026 The Formal Conjectures Authors and distributed under Apache-2.0. They follow [Formal Conjectures at the pinned revision](https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/ErdosProblems/1034.lean).
 
 The mathematical sources include Erdős (1993), Edwards (1977), Khadžiivanov and Nikiforov (1979), and Ma and Tang (2025). Bibliographic details are in [formalization.yaml](formalization.yaml). The book theorem and the two historical attributions are also documented in [Books in graphs](https://arxiv.org/abs/math/0405080). The repository uses the [Apache-2.0 license](LICENSE).
+
+## Development & Verification
+- **Production:** Under human maintainer direction (`Eonwoo Yoo`), the AI coding agent (`Codex in Orca (gpt-6.2-astra)`) drafted the original Lean 4 proof modules and packaging from the cited mathematical sources and pinned upstream statements.
+- **Self-assessment:** The maintainer (`Eonwoo Yoo`) audited statement and definition fidelity, Mathlib-only source originality, `0 sorry` outside `Challenge.lean`, standard axioms (`propext`, `Classical.choice`, `Quot.sound`), and independent verification via `lake build`, `leanchecker`, and Palomar Comparator (Lean, NanoDa, and con-ron). No independent human domain-expert mathematical referee has reviewed the proof.
