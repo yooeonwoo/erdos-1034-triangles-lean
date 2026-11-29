@@ -1,0 +1,56 @@
+version: "v0.4"
+project:
+  name: "Erdős problem 1034"
+  description: >-
+    Four results on vertices adjacent to two corners of a triangle in graphs
+    with more than n²/4 edges. The development proves the book theorem, the
+    failure of the one-half conjecture, and upper bounds with and without the
+    restriction to K₄-free graphs.
+  authors: ["Eonwoo Yoo (yooeonwoo)"]
+  responsible_maintainers: ["Eonwoo Yoo (yooeonwoo)"]
+  license: "Apache-2.0"
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05C35"]
+sources:
+  - title: "Some of my favorite solved and unsolved problems in graph theory"
+    authors: ["Paul Erdős"]
+    type: "article"
+    location: "Quaestiones Mathematicae 16 (1993), 333–350"
+    relationship: "background"
+  - title: "A lower bound for the largest number of triangles with a common edge"
+    authors: ["C. S. Edwards"]
+    type: "unpublished manuscript"
+    location: "1977. Bibliographic record in Bollobás and Nikiforov, Books in graphs, reference 3."
+    relationship: "independently-proves"
+  - title: "Solution of a problem of P. Erdős about the maximum number of triangles with a common edge in a graph"
+    authors: ["N. Khadžiivanov", "V. Nikiforov"]
+    type: "article"
+    location: "C. R. Acad. Bulgare Sci. 32 (1979), 1315–1318 (in Russian)"
+    relationship: "independently-proves"
+  - title: "On Erdős Problem #1034"
+    authors: ["Jie Ma", "Quanyu Tang"]
+    type: "research note"
+    id: "https://staff.ustc.edu.cn/~jiema/Erdos-1034.pdf"
+    location: "2025. See the authors' comments on Erdős problem 1034 for the K₄-free variant."
+    relationship: "independently-proves"
+  - title: "Formal Conjectures, Erdős Problem 1034"
+    authors: ["The Formal Conjectures Authors"]
+    type: "formal problem statements"
+    id: "https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/ErdosProblems/1034.lean"
+    location: "Definition JoinedToTwo and all four theorem statements"
+    relationship: "formalizes"
+    license: "Apache-2.0"
+status:
+  scope: "All four statements in the public solution module."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+automation:
+  methods:
+    - method: "agent"
+      framework: "Codex in Orca"
+      models: ["gpt-6.2-astra"]
+review:
+  status: "self-assessed"
+  notes: "The local verification transcript records the source and kernel checks."
